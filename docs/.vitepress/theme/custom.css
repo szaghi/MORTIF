@@ -1,5 +1,4 @@
 /* MORTIF identity: 2.5 Harai in the Sakura palette, on the Sumi family roles. */
-@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   --sumi-ground: #fbf6f5;
@@ -34,8 +33,6 @@
 }
 
 :root, .dark {
-  --vp-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
   --vp-c-bg: var(--sumi-ground);
   --vp-c-bg-alt: var(--sumi-ground-alt);
@@ -83,9 +80,9 @@
 
 /* the name is set in the family display face */
 .VPHero .name, .VPNavBarTitle .title {
-  font-family: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  font-family: var(--sumi-font-display);
+  font-weight: var(--sumi-font-display-weight);
+  letter-spacing: var(--sumi-font-display-tracking);
 }
 .VPHero .text { color: var(--sumi-link); font-weight: 600; }
 
