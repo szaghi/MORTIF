@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="morton3D of i = 5, j = 3, k = 6: the bits of the three indexes interleaved into the code 371">
+<title>morton3D of i = 5, j = 3, k = 6: the bits of the three indexes interleaved into the code 371</title>
+<rect x="0.5" y="0.5" width="399" height="399" rx="8" fill="#ffffff" stroke="#eadfdd"/>
+<text x="20" y="32" font-family="'IBM Plex Sans', 'IBM Plex Sans Variable', system-ui, sans-serif" font-size="16" fill="#16171a" text-anchor="start" font-weight="600">morton3D: three indexes, one code</text>
+<text x="20" y="386" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#55585e" text-anchor="start">demorton3D(371) gives back i = 5, j = 3, k = 6</text>
+<text x="371" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">0</text>
+<text x="337" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">1</text>
+<text x="303" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">2</text>
+<text x="269" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">3</text>
+<text x="235" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">4</text>
+<text x="201" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">5</text>
+<text x="167" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">6</text>
+<text x="133" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">7</text>
+<text x="99" y="240" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#55585e" text-anchor="middle">8</text>
+<text x="20" y="78" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#c2185b" text-anchor="start" font-weight="600">i = 5</text>
+<line x1="371" y1="88" x2="371" y2="228" stroke="#c2185b" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="356" y="58" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.22" stroke="#c2185b"/>
+<text x="371" y="78" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<line x1="269" y1="88" x2="269" y2="228" stroke="#c2185b" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="254" y="58" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.05" stroke="#c2185b"/>
+<text x="269" y="78" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<line x1="167" y1="88" x2="167" y2="228" stroke="#c2185b" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="152" y="58" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.22" stroke="#c2185b"/>
+<text x="167" y="78" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<text x="20" y="126" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#0b7a75" text-anchor="start" font-weight="600">j = 3</text>
+<line x1="337" y1="136" x2="337" y2="228" stroke="#0b7a75" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="322" y="106" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.22" stroke="#0b7a75"/>
+<text x="337" y="126" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<line x1="235" y1="136" x2="235" y2="228" stroke="#0b7a75" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="220" y="106" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.22" stroke="#0b7a75"/>
+<text x="235" y="126" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<line x1="133" y1="136" x2="133" y2="228" stroke="#0b7a75" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="118" y="106" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.05" stroke="#0b7a75"/>
+<text x="133" y="126" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<text x="20" y="174" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#6d7178" text-anchor="start" font-weight="600">k = 6</text>
+<line x1="303" y1="184" x2="303" y2="228" stroke="#6d7178" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="288" y="154" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.05" stroke="#6d7178"/>
+<text x="303" y="174" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<line x1="201" y1="184" x2="201" y2="228" stroke="#6d7178" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="186" y="154" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.22" stroke="#6d7178"/>
+<text x="201" y="174" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<line x1="99" y1="184" x2="99" y2="228" stroke="#6d7178" stroke-opacity="0.6" stroke-dasharray="2 3"/>
+<rect x="84" y="154" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.22" stroke="#6d7178"/>
+<text x="99" y="174" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<text x="20" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#16171a" text-anchor="start" font-weight="600">code</text>
+<rect x="356" y="250" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.22" stroke="#c2185b"/>
+<text x="371" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<rect x="322" y="250" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.22" stroke="#0b7a75"/>
+<text x="337" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<rect x="288" y="250" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.05" stroke="#6d7178"/>
+<text x="303" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<rect x="254" y="250" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.05" stroke="#c2185b"/>
+<text x="269" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<rect x="220" y="250" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.22" stroke="#0b7a75"/>
+<text x="235" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<rect x="186" y="250" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.22" stroke="#6d7178"/>
+<text x="201" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<rect x="152" y="250" width="30" height="30" rx="3" fill="#c2185b" fill-opacity="0.22" stroke="#c2185b"/>
+<text x="167" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<rect x="118" y="250" width="30" height="30" rx="3" fill="#0b7a75" fill-opacity="0.05" stroke="#0b7a75"/>
+<text x="133" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">0</text>
+<rect x="84" y="250" width="30" height="30" rx="3" fill="#6d7178" fill-opacity="0.22" stroke="#6d7178"/>
+<text x="99" y="270" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" fill="#16171a" text-anchor="middle">1</text>
+<text x="20" y="320" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#16171a" text-anchor="start">morton3D(i=5, j=3, k=6) = 371</text>
+<text x="20" y="342" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#55585e" text-anchor="start">bit 3b of the code is bit b of i,</text>
+<text x="20" y="358" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#55585e" text-anchor="start">bit 3b+1 of j, bit 3b+2 of k</text>
+</svg>

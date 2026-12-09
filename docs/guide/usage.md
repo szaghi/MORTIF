@@ -49,7 +49,7 @@ use mortif
 integer(int64) :: code
 
 code = morton2D(i=3_int32, j=1_int32)
-print '(A,I20)', "Morton code of {3,1}: ", code   ! 11
+print '(A,I20)', "Morton code of {3,1}: ", code   ! 7
 ```
 
 For 2D, `i` bits occupy even positions and `j` bits occupy odd positions of the 64-bit result.
@@ -62,8 +62,8 @@ use mortif
 
 integer(int32) :: i, j
 
-call demorton2D(code=11_int64, i=i, j=j)
-print '(A,2(I0,1X))', "Decoded indexes of code 11: ", i, j   ! 3 1
+call demorton2D(code=7_int64, i=i, j=j)
+print '(A,2(I0,1X))', "Decoded indexes of code 7: ", i, j   ! 3 1
 ```
 
 ## Elemental Use on Arrays
@@ -81,7 +81,7 @@ integer(int32) :: di(4), dj(4)
 
 ! Encode all 4 points at once
 codes = morton2D(i=ix, j=iy)
-print *, codes   ! 0 1 4 5
+print *, codes   ! 0 1 6 7
 
 ! Decode all 4 codes at once
 call demorton2D(code=codes, i=di, j=dj)
@@ -96,7 +96,7 @@ All four procedures accept an optional `b` argument (`integer(int16)`) that limi
 This is useful when you know your indexes fit within a smaller range and want to keep only the relevant bits:
 
 ```fortran
-use, intrinsic :: iso_fortran_env, only : int32, int64
+use, intrinsic :: iso_fortran_env, only : int16, int32, int64
 use mortif
 
 integer(int64) :: code

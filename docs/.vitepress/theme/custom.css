@@ -102,3 +102,25 @@
 .VPHero .image-bg { display: none; }
 
 :focus-visible { outline: 2px solid var(--sumi-focus-ring); outline-offset: 2px; }
+
+/* ---------- Layout (not identity): the gallery of the home page ----------
+   Images drawn by scripts/gallery.sh, each in a light and a dark drawing: the page shows the one of its theme.
+   Three to a row on a wide screen, one on a phone. */
+.vp-doc .mortif-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 16px 0;
+}
+.vp-doc .mortif-gallery figure { margin: 0; }
+.vp-doc .mortif-gallery figure p { margin: 0; }
+.vp-doc .mortif-gallery img { width: 100%; height: auto; }
+.vp-doc .mortif-gallery figcaption p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .mortif-gallery .dark-only { display: none; }
+.dark .vp-doc .mortif-gallery .light-only { display: none; }
+.dark .vp-doc .mortif-gallery .dark-only { display: block; }

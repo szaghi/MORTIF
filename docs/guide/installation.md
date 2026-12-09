@@ -98,6 +98,22 @@ fobis rule --ex makedoc          # build ford API documentation
 
 Documentation generation requires `formal` and Node.js (VitePress).
 
+### As a dependency of your project
+
+Declare MORTIF in the `fobos` of your project, with PENF before it (`fobis fetch` is not transitive), then fetch:
+
+```ini
+[dependencies]
+deps_dir = src/third_party
+PENF     = https://github.com/szaghi/PENF :: branch=master
+MORTIF   = https://github.com/szaghi/MORTIF :: branch=master
+```
+
+```bash
+fobis fetch              # fetch MORTIF and PENF
+fobis fetch --update     # update them
+```
+
 ## Build with fpm
 
 ```bash
@@ -109,5 +125,5 @@ As a dependency of your fpm project:
 
 ```toml
 [dependencies]
-MORTIF = { git = "https://github.com/szaghi/MORTIF" }
+MORTIF = { git = "https://github.com/szaghi/MORTIF", branch = "master" }
 ```

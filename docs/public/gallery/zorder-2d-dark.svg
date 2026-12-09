@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="morton2D on a 8 by 8 grid: each cell holds its code, the curve visits the codes in order">
+<title>morton2D on a 8 by 8 grid: each cell holds its code, the curve visits the codes in order</title>
+<rect x="0.5" y="0.5" width="399" height="399" rx="8" fill="#1c1318" stroke="#33262d"/>
+<text x="20" y="32" font-family="'IBM Plex Sans', 'IBM Plex Sans Variable', system-ui, sans-serif" font-size="16" fill="#eef0f3" text-anchor="start" font-weight="600">morton2D: a 8 × 8 grid in Z-order</text>
+<text x="20" y="386" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#a7adb6" text-anchor="start">codes from morton2D, the curve from demorton2D</text>
+<text x="212" y="56" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" fill="#a7adb6" text-anchor="middle">i →</text>
+<text x="48" y="216" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" fill="#a7adb6" text-anchor="middle" transform="rotate(-90 48 216)">j ↓</text>
+<line x1="60" y1="64" x2="364" y2="64" stroke="#33262d"/>
+<line x1="60" y1="64" x2="60" y2="368" stroke="#33262d"/>
+<line x1="60" y1="102" x2="364" y2="102" stroke="#33262d"/>
+<line x1="98" y1="64" x2="98" y2="368" stroke="#33262d"/>
+<line x1="60" y1="140" x2="364" y2="140" stroke="#33262d"/>
+<line x1="136" y1="64" x2="136" y2="368" stroke="#33262d"/>
+<line x1="60" y1="178" x2="364" y2="178" stroke="#33262d"/>
+<line x1="174" y1="64" x2="174" y2="368" stroke="#33262d"/>
+<line x1="60" y1="216" x2="364" y2="216" stroke="#33262d"/>
+<line x1="212" y1="64" x2="212" y2="368" stroke="#33262d"/>
+<line x1="60" y1="254" x2="364" y2="254" stroke="#33262d"/>
+<line x1="250" y1="64" x2="250" y2="368" stroke="#33262d"/>
+<line x1="60" y1="292" x2="364" y2="292" stroke="#33262d"/>
+<line x1="288" y1="64" x2="288" y2="368" stroke="#33262d"/>
+<line x1="60" y1="330" x2="364" y2="330" stroke="#33262d"/>
+<line x1="326" y1="64" x2="326" y2="368" stroke="#33262d"/>
+<line x1="60" y1="368" x2="364" y2="368" stroke="#33262d"/>
+<line x1="364" y1="64" x2="364" y2="368" stroke="#33262d"/>
+<line x1="79" y1="83" x2="117" y2="83" stroke="#43d1c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="83" x2="79" y2="121" stroke="#44d2cd" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="121" x2="117" y2="121" stroke="#44d2d3" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="121" x2="155" y2="83" stroke="#45cdd4" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="83" x2="193" y2="83" stroke="#46c8d5" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="83" x2="155" y2="121" stroke="#46c3d6" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="121" x2="193" y2="121" stroke="#47bed7" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="121" x2="79" y2="159" stroke="#48b8d8" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="159" x2="117" y2="159" stroke="#48b3d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="159" x2="79" y2="197" stroke="#49aeda" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="197" x2="117" y2="197" stroke="#4aa8db" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="197" x2="155" y2="159" stroke="#4aa3dc" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="159" x2="193" y2="159" stroke="#4b9edd" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="159" x2="155" y2="197" stroke="#4c98de" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="197" x2="193" y2="197" stroke="#4d93df" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="197" x2="231" y2="83" stroke="#4d8ee0" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="83" x2="269" y2="83" stroke="#4e88e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="83" x2="231" y2="121" stroke="#4f83e2" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="121" x2="269" y2="121" stroke="#507de3" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="121" x2="307" y2="83" stroke="#5178e3" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="83" x2="345" y2="83" stroke="#5273e4" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="83" x2="307" y2="121" stroke="#526de5" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="121" x2="345" y2="121" stroke="#5368e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="121" x2="231" y2="159" stroke="#5462e7" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="159" x2="269" y2="159" stroke="#555de8" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="159" x2="231" y2="197" stroke="#5658e9" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="197" x2="269" y2="197" stroke="#5b57e9" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="197" x2="307" y2="159" stroke="#6258ea" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="159" x2="345" y2="159" stroke="#6a59eb" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="159" x2="307" y2="197" stroke="#7159ec" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="197" x2="345" y2="197" stroke="#785aec" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="197" x2="79" y2="235" stroke="#7f5bed" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="235" x2="117" y2="235" stroke="#865cee" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="235" x2="79" y2="273" stroke="#8d5def" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="273" x2="117" y2="273" stroke="#945eef" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="273" x2="155" y2="235" stroke="#9b5ff0" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="235" x2="193" y2="235" stroke="#a260f1" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="235" x2="155" y2="273" stroke="#a961f1" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="273" x2="193" y2="273" stroke="#b062f2" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="273" x2="79" y2="311" stroke="#b763f3" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="311" x2="117" y2="311" stroke="#be64f3" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="311" x2="79" y2="349" stroke="#c565f4" stroke-width="2" stroke-linecap="round"/>
+<line x1="79" y1="349" x2="117" y2="349" stroke="#cc66f5" stroke-width="2" stroke-linecap="round"/>
+<line x1="117" y1="349" x2="155" y2="311" stroke="#d368f5" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="311" x2="193" y2="311" stroke="#d969f6" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="311" x2="155" y2="349" stroke="#e06af6" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="349" x2="193" y2="349" stroke="#e76bf7" stroke-width="2" stroke-linecap="round"/>
+<line x1="193" y1="349" x2="231" y2="235" stroke="#ed6cf8" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="235" x2="269" y2="235" stroke="#f46df8" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="235" x2="231" y2="273" stroke="#f96ef7" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="273" x2="269" y2="273" stroke="#f96ff2" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="273" x2="307" y2="235" stroke="#fa71ed" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="235" x2="345" y2="235" stroke="#fa72e7" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="235" x2="307" y2="273" stroke="#fb73e2" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="273" x2="345" y2="273" stroke="#fb74dd" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="273" x2="231" y2="311" stroke="#fc75d8" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="311" x2="269" y2="311" stroke="#fc76d3" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="311" x2="231" y2="349" stroke="#fd78ce" stroke-width="2" stroke-linecap="round"/>
+<line x1="231" y1="349" x2="269" y2="349" stroke="#fd79c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="269" y1="349" x2="307" y2="311" stroke="#fe7ac4" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="311" x2="345" y2="311" stroke="#fe7bbf" stroke-width="2" stroke-linecap="round"/>
+<line x1="345" y1="311" x2="307" y2="349" stroke="#ff7dbb" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="349" x2="345" y2="349" stroke="#ff7eb6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="79" cy="83" r="2" fill="#43d1c6"/>
+<circle cx="117" cy="83" r="2" fill="#44d2cd"/>
+<circle cx="79" cy="121" r="2" fill="#44d2d3"/>
+<circle cx="117" cy="121" r="2" fill="#45cdd4"/>
+<circle cx="155" cy="83" r="2" fill="#46c8d5"/>
+<circle cx="193" cy="83" r="2" fill="#46c3d6"/>
+<circle cx="155" cy="121" r="2" fill="#47bed7"/>
+<circle cx="193" cy="121" r="2" fill="#48b9d8"/>
+<circle cx="79" cy="159" r="2" fill="#48b4d9"/>
+<circle cx="117" cy="159" r="2" fill="#49afda"/>
+<circle cx="79" cy="197" r="2" fill="#4aa9db"/>
+<circle cx="117" cy="197" r="2" fill="#4aa4dc"/>
+<circle cx="155" cy="159" r="2" fill="#4b9fdd"/>
+<circle cx="193" cy="159" r="2" fill="#4c9ade"/>
+<circle cx="155" cy="197" r="2" fill="#4d94df"/>
+<circle cx="193" cy="197" r="2" fill="#4d8fe0"/>
+<circle cx="231" cy="83" r="2" fill="#4e8ae1"/>
+<circle cx="269" cy="83" r="2" fill="#4f84e1"/>
+<circle cx="231" cy="121" r="2" fill="#507fe2"/>
+<circle cx="269" cy="121" r="2" fill="#507ae3"/>
+<circle cx="307" cy="83" r="2" fill="#5174e4"/>
+<circle cx="345" cy="83" r="2" fill="#526fe5"/>
+<circle cx="307" cy="121" r="2" fill="#536ae6"/>
+<circle cx="345" cy="121" r="2" fill="#5464e7"/>
+<circle cx="231" cy="159" r="2" fill="#555fe7"/>
+<circle cx="269" cy="159" r="2" fill="#555ae8"/>
+<circle cx="231" cy="197" r="2" fill="#5856e9"/>
+<circle cx="269" cy="197" r="2" fill="#5f57ea"/>
+<circle cx="307" cy="159" r="2" fill="#6658eb"/>
+<circle cx="345" cy="159" r="2" fill="#6d59eb"/>
+<circle cx="307" cy="197" r="2" fill="#745aec"/>
+<circle cx="345" cy="197" r="2" fill="#7b5bed"/>
+<circle cx="79" cy="235" r="2" fill="#825cee"/>
+<circle cx="117" cy="235" r="2" fill="#895dee"/>
+<circle cx="79" cy="273" r="2" fill="#905eef"/>
+<circle cx="117" cy="273" r="2" fill="#975ff0"/>
+<circle cx="155" cy="235" r="2" fill="#9e60f0"/>
+<circle cx="193" cy="235" r="2" fill="#a561f1"/>
+<circle cx="155" cy="273" r="2" fill="#ac62f2"/>
+<circle cx="193" cy="273" r="2" fill="#b363f2"/>
+<circle cx="79" cy="311" r="2" fill="#ba64f3"/>
+<circle cx="117" cy="311" r="2" fill="#c165f4"/>
+<circle cx="79" cy="349" r="2" fill="#c766f4"/>
+<circle cx="117" cy="349" r="2" fill="#ce67f5"/>
+<circle cx="155" cy="311" r="2" fill="#d568f5"/>
+<circle cx="193" cy="311" r="2" fill="#db69f6"/>
+<circle cx="155" cy="349" r="2" fill="#e26af7"/>
+<circle cx="193" cy="349" r="2" fill="#e86bf7"/>
+<circle cx="231" cy="235" r="2" fill="#ef6cf8"/>
+<circle cx="269" cy="235" r="2" fill="#f56df8"/>
+<circle cx="231" cy="273" r="2" fill="#f96ef6"/>
+<circle cx="269" cy="273" r="2" fill="#f970f1"/>
+<circle cx="307" cy="235" r="2" fill="#fa71ec"/>
+<circle cx="345" cy="235" r="2" fill="#fa72e6"/>
+<circle cx="307" cy="273" r="2" fill="#fb73e1"/>
+<circle cx="345" cy="273" r="2" fill="#fb74dc"/>
+<circle cx="231" cy="311" r="2" fill="#fc75d7"/>
+<circle cx="269" cy="311" r="2" fill="#fc77d2"/>
+<circle cx="231" cy="349" r="2" fill="#fd78cd"/>
+<circle cx="269" cy="349" r="2" fill="#fd79c9"/>
+<circle cx="307" cy="311" r="2" fill="#fe7ac4"/>
+<circle cx="345" cy="311" r="2" fill="#fe7bbf"/>
+<circle cx="307" cy="349" r="2" fill="#ff7dbb"/>
+<circle cx="345" cy="349" r="2" fill="#ff7eb6"/>
+<text x="63" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">0</text>
+<text x="101" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">1</text>
+<text x="139" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">4</text>
+<text x="177" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">5</text>
+<text x="215" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">16</text>
+<text x="253" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">17</text>
+<text x="291" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">20</text>
+<text x="329" y="75" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">21</text>
+<text x="63" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">2</text>
+<text x="101" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">3</text>
+<text x="139" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">6</text>
+<text x="177" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">7</text>
+<text x="215" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">18</text>
+<text x="253" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">19</text>
+<text x="291" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">22</text>
+<text x="329" y="113" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">23</text>
+<text x="63" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">8</text>
+<text x="101" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">9</text>
+<text x="139" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">12</text>
+<text x="177" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">13</text>
+<text x="215" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">24</text>
+<text x="253" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">25</text>
+<text x="291" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">28</text>
+<text x="329" y="151" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">29</text>
+<text x="63" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">10</text>
+<text x="101" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">11</text>
+<text x="139" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">14</text>
+<text x="177" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">15</text>
+<text x="215" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">26</text>
+<text x="253" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">27</text>
+<text x="291" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">30</text>
+<text x="329" y="189" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">31</text>
+<text x="63" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">32</text>
+<text x="101" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">33</text>
+<text x="139" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">36</text>
+<text x="177" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">37</text>
+<text x="215" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">48</text>
+<text x="253" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">49</text>
+<text x="291" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">52</text>
+<text x="329" y="227" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">53</text>
+<text x="63" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">34</text>
+<text x="101" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">35</text>
+<text x="139" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">38</text>
+<text x="177" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">39</text>
+<text x="215" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">50</text>
+<text x="253" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">51</text>
+<text x="291" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">54</text>
+<text x="329" y="265" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">55</text>
+<text x="63" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">40</text>
+<text x="101" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">41</text>
+<text x="139" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">44</text>
+<text x="177" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">45</text>
+<text x="215" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">56</text>
+<text x="253" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">57</text>
+<text x="291" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">60</text>
+<text x="329" y="303" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">61</text>
+<text x="63" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">42</text>
+<text x="101" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">43</text>
+<text x="139" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">46</text>
+<text x="177" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">47</text>
+<text x="215" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">58</text>
+<text x="253" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">59</text>
+<text x="291" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">62</text>
+<text x="329" y="341" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#a7adb6" text-anchor="start" stroke="#1c1318" stroke-width="3" paint-order="stroke">63</text>
+</svg>
