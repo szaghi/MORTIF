@@ -10,6 +10,9 @@ authors    = Stefano Zaghi
 [scaffold]
 toolchain = linux-gnu
 fpm       = true
+# LFortran, evaluated by the Matrix workflow (scripts/ci/matrix.sh): the LFortran CI of the ecosystem, after PENF, FACE,
+# BeFoR64 and FLAP
+matrix    = linux-lfortran
 
 [dependencies]
 deps_dir   = src/third_party
@@ -20,6 +23,7 @@ modes = shared-gnu static-gnu shared-gnu-debug static-gnu-debug
         shared-intel static-intel shared-intel-debug static-intel-debug
         tests-gnu tests-gnu-debug
         tests-intel tests-intel-debug
+        static-lfortran tests-lfortran
 
 [common-variables]
 $CSHARED_GNU = -cpp -c -fPIC -frealloc-lhs
@@ -27,10 +31,13 @@ $CSHARED_INT = -cpp -c -fpic -assume realloc_lhs
 $LSHARED     = -shared
 $CSTATIC_GNU = -cpp -c -frealloc-lhs -fno-range-check
 $CSTATIC_INT = -cpp -c -assume realloc_lhs
+# LFortran does not preprocess .F90 by itself: --cpp is mandatory; it reallocates an allocatable array on assignment
+# only with --realloc-lhs-arrays (as -frealloc-lhs and -assume realloc_lhs above)
+$CSTATIC_LF  = -c --cpp --realloc-lhs-arrays
 $DEBUG_GNU   = -O0 -g3 -fno-range-check -Warray-bounds -Wcharacter-truncation -Wline-truncation -Wimplicit-interface -Wimplicit-procedure -Wunderflow -fcheck=all -fmodule-private -ffree-line-length-132 -fimplicit-none -fbacktrace -fdump-core -finit-real=nan -std=f2008 -fall-intrinsics
 $DEBUG_INT   = -O0 -debug all -check all -warn all -extend-source 132 -traceback -gen-interfaces#-fpe-all=0 -fp-stack-check -fstack-protector-all -ftrapuv -no-ftz -std08
 $OPTIMIZE    = -O2
-$EXDIRS      = ./src/third_party/PENF/src/tests/
+$EXDIRS      = ./src/third_party/PENF/src/tests/ ./src/third_party/PENF/docs/
 
 # main modes
 # GNU
@@ -108,6 +115,31 @@ template  = template-static-intel-debug
 build_dir = ./exe/
 
 #templates
+# LFortran (alpha, tested by the Matrix workflow)
+[static-lfortran]
+template  = template-static-lfortran
+target    = mortif.f90
+build_dir = ./static/
+output    = libmortif.a
+mklib     = static
+
+[tests-lfortran]
+template  = template-static-lfortran
+build_dir = ./exe/
+
+[template-static-lfortran]
+compiler     = lfortran
+cflags       = $CSTATIC_LF $OPTIMIZE
+lflags       = $OPTIMIZE
+exclude_dirs = $EXDIRS
+mod_dir      = ./mod/
+obj_dir      = ./obj/
+src          = ./src/
+colors       = True
+quiet        = False
+log          = True
+jobs         = 2
+
 [template-shared-gnu]
 compiler     = gnu
 cflags       = $CSHARED_GNU $OPTIMIZE

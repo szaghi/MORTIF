@@ -85,6 +85,9 @@ job of `docs.yml` run in the container `ghcr.io/szaghi/fortran-toolchains:gnu-16
 gfortran 16.2, Open MPI 5.0.11, FoBiS, formal), set by `[scaffold] toolchain_image` in `fobos`; `install.yml` and
 `release.yml` run on the bare runner.
 
+`matrix.yml` runs `scripts/ci/matrix.sh` on the toolchains of `[scaffold] matrix`: LFortran, mode `tests-lfortran` (with
+`--realloc-lhs-arrays`: LFortran does not reallocate on assignment by default), blocking like any other compiler.
+
 ## Code Architecture
 
 ```
